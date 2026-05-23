@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mauricio Acuña
 
-<!--
-**mauricio-acuna/mauricio-acuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer based in Spain.
 
-Here are some ideas to get you started:
+I build backend systems with Spring Boot, APIs, PostgreSQL, Docker and applied AI workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+- Agentic Operations Platform — local MVP for SRE/CS agent workflows, approvals, policy engine and audit trail.
+- Corporate Reports Automation — Spring Boot system for report generation and distribution.
+- Intelligent Approval Workflows — workflow engine prototype with business rules and SLA escalation.
+- Odin Prompting — Java + Angular platform for prompt management.
+
+## Core stack
+
+Java 17/21 · Spring Boot · REST APIs · PostgreSQL · Redis · Docker · Angular · Node.js · AI agents
