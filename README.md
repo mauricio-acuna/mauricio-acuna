@@ -6,10 +6,10 @@ I build backend systems with Spring Boot, APIs, PostgreSQL, Docker and applied A
 
 ## Featured work
 
-- Agentic Operations Platform — local MVP for SRE/CS agent workflows, approvals, policy engine and audit trail.
-- Corporate Reports Automation — Spring Boot system for report generation and distribution.
-- Intelligent Approval Workflows — workflow engine prototype with business rules and SLA escalation.
-- Odin Prompting — Java + Angular platform for prompt management.
+- [AgentByCodex](https://github.com/mauricio-acuna-labs/AgentByCodex) — local MVP for SRE/CS agent workflows, approvals, policy engine and audit trail.
+- [Corporate Reports Automation](https://github.com/mauricio-acuna-labs/automatizador-reportes-corporativos) — Spring Boot system for report generation and distribution.
+- [Intelligent Approval Workflows](https://github.com/mauricio-acuna-labs/gestor-flujos-aprobacion-inteligentes) — workflow engine prototype with business rules and SLA escalation.
+- [Portfolio and priorities](https://github.com/mauricio-acuna-labs/analisisPortfolio) — current roadmap, evidence and decisions.
 
 ## Core stack
 
